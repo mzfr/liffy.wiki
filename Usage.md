@@ -1,6 +1,3 @@
-Usage
-======
-
 ```bash
 usage: liffy.py [-h]  [-d] [-i] [-e] [-f] [-p] [-a]
                 [-ns] [-r] [--ssh] [-l LOCATION] [--cookies COOKIES]
@@ -21,7 +18,7 @@ optional arguments:
   -r, --relative        use path traversal sequences for attack
   --ssh                 SSH auth log poisoning
   -l LOCATION, --location LOCATION
-                        path to target file (access log, auth log, etc.)
+                        path to the target file (access log, auth log, etc.)
   --cookies COOKIES     session cookies for authentication
 ```
 
