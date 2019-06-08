@@ -75,9 +75,12 @@ Option: `-r`
 This option can be used along with other options so relatively traverse the directories.
 
 EX:
-    - `python liffy.py http://example.com/?id= -s -r`
-    - `python liffy.py http://example.com/?id= -p -r`
-    - `python liffy.py http://example.com/?id= -a -r`
+
+    - python liffy.py http://example.com/?id= -s -r
+
+    - python liffy.py http://example.com/?id= -p -r
+
+    - python liffy.py http://example.com/?id= -a -r
 
 
 #### Specify log path
@@ -87,8 +90,10 @@ Option: `-l` or `--location`
 This option has to be used either with all the log techniques like `authlog`, `sshlog`
 
 EX:
-    - `python liffy.py http://example.com/?id= -s -l /var/auth.log`
-    - `python liffy.py http://example.com/?id= -a -l /var/apache2/access.log`
+
+    - python liffy.py http://example.com/?id= -s -l /var/auth.log
+
+    - python liffy.py http://example.com/?id= -a -l /var/apache2/access.log
 
 By default the following location is used:
 
